@@ -1,1 +1,23 @@
+# Virtual environment
+myvenv/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Firebase secret key
 serviceAccountKey.json
+
+# ML model file
+model.joblib
+*.joblib
+
+# OS + editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
