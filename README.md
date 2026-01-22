@@ -23,7 +23,7 @@ This project demonstrates how to take a classification model from training stage
   - `POST /predict` (predict class + probabilities)
 
 ### 3. Validation Layer
-- `schemas.py` uses Pydantic to enforce strict validation:
+- `Schema.py` uses Pydantic to enforce strict validation:
   - correct types
   - numeric ranges
   - restricted category values using `Literal`
