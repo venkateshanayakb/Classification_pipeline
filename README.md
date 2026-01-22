@@ -57,22 +57,20 @@ This project demonstrates how to take a classification model from training stage
 - Firebase Admin SDK
 - Firestore
 
----
-
 ## Project Structure
 
+```
 Classification Pipeline/
-│── training.py # trains model + saves model.joblib
-│── model.joblib # saved trained model
-│── main.py # FastAPI app (API endpoints)
-│── schemas.py # Pydantic validation schemas
-│── firebase_config.py # Firestore connection setup
-│── test_predict.py # Pytest test cases
-│── serviceAccountKey.json # Firebase key (DO NOT upload to GitHub)
-│── requirements.txt
+├── training.py
+├── main.py
+├── schemas.py
+├── firebase_config.py
+├── test_predict.py
+├── requirements.txt
+├── README.md
+└── serviceAccountKey.json   # (ignored by .gitignore)
 
----
-
+```
 ## Installation and Setup
 
 ### 1. Clone repository
